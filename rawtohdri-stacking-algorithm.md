@@ -8,7 +8,8 @@ rawtohdri uses basic luminance masking to find the best pixels from each exposur
 
 That's pretty much it. The only other detail about how rawtohdri works is its correctly tracking the "center" exposure. That is to say: The 18% gray of the "center" exposure becomes the 18% gray of the output HDRI. The metadata from the "center" image can then be copied over to the output HDRI and still be meaningful. Between the HDRI and the metadata, there is a literal record of the light values at the time the bracket set was photographed.
 
-Rather than try to describe the details any further with math or pseudo-code, I will show you a cleaned up version of the Nuke script I used to rapid-prototype my ideas. The script and sample files can also be downloaded here: [http://rawtohdri.googlecode.com/files/stack_in_nuke.zip stack_in_nuke.zip](http://rawtohdri.googlecode.com/files/stack_in_nuke.zip stack_in_nuke.zip)
+Rather than try to describe the details any further with math or pseudo-code, I will show you a cleaned up version of the Nuke script I used to rapid-prototype my ideas. The script and sample files can also be downloaded here:
+[https://github.com/IBL-tools/raw-to-hdri/releases/download/v0.2.0/stack_in_nuke_v2.zip](https://github.com/IBL-tools/raw-to-hdri/releases/download/v0.2.0/stack_in_nuke_v2.zip)
 
 Here is what the Nuke node graph looks like:
 
