@@ -12,7 +12,7 @@ Rather than try to describe the details any further with math or pseudo-code, I 
 
 Here is what the Nuke node graph looks like:
 
-![algorithm](https://sites.google.com/site/imdump/algorithm.png)
+![](https://cloud.githubusercontent.com/assets/3895772/7605771/11590c1c-f910-11e4-97f8-cea4511fbfbe.png)
 
 The rawtohdri source code documents exactly what it's doing if you want more detail than the above description. The inner-loop is trivially small. Only a few lines of code.
 
