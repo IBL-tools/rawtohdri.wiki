@@ -1,6 +1,4 @@
 # Welcome to the rawtohdri wiki!
 
-* [algorithm](../rawtohdri-stacking-algorithm)
-* [manpage](../manpage)
-
-
+* [algorithm](/IBL-tools/rawtohdri/wiki/rawtohdri-stacking-algorithm)
+* [manpage](/IBL-tools/rawtohdri/wiki/manpage)
