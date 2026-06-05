@@ -1,3 +1,4 @@
+```text
 Usage: rawtohdri <input_dir> [options]
 
 Options:
@@ -14,3 +15,4 @@ Options:
   --float                     Save EXR in FLOAT (32-bit) precision instead of HALF (16-bit)
   --zip                       Save EXR with ZIP (16-scanline block) instead of ZIPS (single-scanline)
   -h, --help                  Show this help text
+```
