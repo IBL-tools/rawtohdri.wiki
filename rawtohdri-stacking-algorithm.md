@@ -1,4 +1,4 @@
-#"algorithm" used by rawtohdri
+# The "algorithm" used by rawtohdri
 
 The algorithm rawtohdri uses for stacking hdris is very simple and exploits the fact digital sensors are innately linear through most of their exposure range. In fact,  rawtohdri relies on having linear input, making no attempt at tone curve discovery and linearization itself.  As they reach the upper limits of their latitude, most digital sensors begin to go slightly non-linear and eventually clip. The trick to making an HDRI from a raw is to keep only well exposed pixels and throw away over or under-exposed and non-linear pixels from the bracketed set.  Once the "good" pixels have been isolated in each image, they can be combined into a final result. 
 
