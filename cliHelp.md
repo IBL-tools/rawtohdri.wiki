@@ -1,25 +1,16 @@
-	rawtohdri Version:  0.2.0 Copyright 2011 Aaron Estrada bin.echo@gmail.com
-	
-	Usage: stacker [OPTION]  INPUT_RAW_DIR 
-	
-	raw2hdri batch-processes bracketed camera RAW files into exr format HDR
-	images. It works with any raw file format dcraw supports. The only required
-	argument is INPUT_RAW_DIR, in which case the default behavior is to dump the
-	resulting HDRIs in the INPUT_RAW_DIR with the file name hdrout_%04d.exr . 
-	The output images may alternately be nested in a dir named exr inside the
-	input dir using the -n flag.  The size of the bracket steps may be set with
-	the -e flag ( Default = ev 3 ). raw2hdri assumes bracketed images are ordered
-	darkest exposure to brightest. 
-	
-	Options:
-	
-	-x, --chunk=NUM Number of images per HDR stack      ( Default = 3 )
-	-e, --ev=BRACKET_EV     ( Default = 3 )
-	-c, --center=CENTER_BRACKET  ( Default = 2 ) ( second exposure )
-	-n, --nest      Nest output images in dir named "exr" in input dir
-	-o, --out-basename=OUTPUT_IMAGES_BASENAME  ( Default = hdrout_%04d.exr )
-	-d, --out-dir=OUTPUT_IMAGES_DIR            ( Default = input_images_dir )
-	-l, --lo=LOWCLIP_VALUE   (Default 0.70)
-	-H, --hi=HICLIP_VALUE    (Default 0.80)
-	-h, --help   Use the long form --help for more detailed help & examples.
-	-v, --verbose  Turn on verbose output in Workers
+Usage: rawtohdri <input_dir> [options]
+
+Options:
+  -x, --chunk <int>           Number of bracketed shots per HDR image (default: 3)
+  -e, --ev <float>            EV spacing between shots (default: 3.0)
+  -c, --center <int>          Index (1-based) of the center exposure for metadata (default: 2)
+  -n, --nest                  Create a sub-directory 'exr/' under input_dir for output
+  -o, --output-basename <str> Prefix for output EXR files (default: "hdrout_")
+  -d, --output-dir <path>     Directory to write output files (default: input_dir)
+  -l, --lo <float>            Luma threshold for lower blend boundary (default: 0.7)
+  -H, --hi <float>            Luma threshold for upper blend boundary (default: 0.8)
+  -v, --verbose               Enable verbose logging
+  --rotate <int>              Rotate image: 0, 90, 180, 270 (default: 0, native sensor)
+  --float                     Save EXR in FLOAT (32-bit) precision instead of HALF (16-bit)
+  --zip                       Save EXR with ZIP (16-scanline block) instead of ZIPS (single-scanline)
+  -h, --help                  Show this help text
